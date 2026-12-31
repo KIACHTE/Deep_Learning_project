@@ -1,0 +1,4 @@
+__pycache__/
+*.log
+training/data.npz
+*.mp4
